@@ -19,7 +19,7 @@
       "id": 1,
       "category": "attractions",
       "featured": true,
-      "image": "images/boudhanath.jpg",
+      "image": "https://workers.dev",
       "en": {
         "name": "Boudhanath Stupa",
         "city": "Kathmandu",
@@ -37,15 +37,15 @@
         "fullDesc": "नेपालको सबैभन्दा ठूलो गोलाकार स्तूपहरू मध्ये एक। साँझको समयमा बत्ती बाल्दा यहाँको वातावरण अत्यन्तै शान्त देखिन्छ।"
       },
       "actions": [
-        { "type": "map", "labelEn": "📍 Google Maps", "labelNe": "📍 नक्सा हेर्नुहोस्", "url": "https://maps.google.com/?q=Boudhanath+Stupa+Kathmandu" },
-        { "type": "web", "labelEn": "🌐 Heritage Info", "labelNe": "🌐 थप जानकारी", "url": "https://whc.unesco.org/en/list/121/" }
+        { "type": "map", "labelEn": "📍 Google Maps", "labelNe": "📍 नक्सा हेर्नुहोस्", "url": "https://google.com" },
+        { "type": "web", "labelEn": "🌐 Heritage Info", "labelNe": "🌐 थप जानकारी", "url": "https://unesco.org" }
       ]
     },
     {
       "id": 2,
       "category": "attractions",
       "featured": true,
-      "image": "images/phewa.jpg",
+      "image": "https://workers.dev",
       "en": {
         "name": "Phewa Lake & Tal Barahi",
         "city": "Pokhara",
@@ -63,14 +63,14 @@
         "fullDesc": "तालको बीचमा रहेको तालबाराही मन्दिर दर्शन गर्न रंगीन काठको डुङ्गा सयर गर्नुहोस्।"
       },
       "actions": [
-        { "type": "map", "labelEn": "📍 Google Maps", "labelNe": "📍 नक्सा हेर्नुहोस्", "url": "https://maps.google.com/?q=Phewa+Lake+Pokhara" }
+        { "type": "map", "labelEn": "📍 Google Maps", "labelNe": "📍 नक्सा हेर्नुहोस्", "url": "https://google.com" }
       ]
     },
     {
       "id": 3,
       "category": "food",
       "featured": true,
-      "image": "images/momo.jpg",
+      "image": "https://workers.dev",
       "en": {
         "name": "Yangling Tibetan Restaurant (Momos)",
         "city": "Kathmandu",
@@ -88,14 +88,14 @@
         "fullDesc": "स्थानीय र पर्यटक दुवैमाझ लोकप्रिय यस ठाउँमा परम्परागत थुक्पा र मःमको उत्कृष्ट स्वाद पाइन्छ।"
       },
       "actions": [
-        { "type": "map", "labelEn": "📍 Google Maps", "labelNe": "📍 नक्सा हेर्नुहोस्", "url": "https://maps.google.com/?q=Yangling+Tibetan+Restaurant+Kathmandu" }
+        { "type": "map", "labelEn": "📍 Google Maps", "labelNe": "📍 नक्सा हेर्नुहोस्", "url": "https://google.com" }
       ]
     },
     {
       "id": 4,
       "category": "food",
       "featured": true,
-      "image": "images/coffee.jpg",
+      "image": "https://workers.dev",
       "en": {
         "name": "Himalayan Java Coffee",
         "city": "Thamel, Kathmandu",
@@ -113,7 +113,7 @@
         "fullDesc": "ठमेल घुम्नु अघि वा पछि ताजा कफी र बेकरी परिकारको आनन्द लिन उपयुक्त ठाउँ।"
       },
       "actions": [
-        { "type": "map", "labelEn": "📍 Google Maps", "labelNe": "📍 नक्सा हेर्नुहोस्", "url": "https://maps.google.com/?q=Himalayan+Java+Coffee+Thamel" },
+        { "type": "map", "labelEn": "📍 Google Maps", "labelNe": "📍 नक्सा हेर्नुहोस्", "url": "https://google.com" },
         { "type": "phone", "labelEn": "📞 Call Cafe", "labelNe": "📞 फोन गर्नुहोस्", "url": "tel:+97714422519" },
         { "type": "web", "labelEn": "🌐 Website", "labelNe": "🌐 वेबसाइट", "url": "https://himalayanjava.com" }
       ]
@@ -122,7 +122,7 @@
       "id": 5,
       "category": "hotels",
       "featured": false,
-      "image": "images/dwarikas.jpg",
+      "image": "https://workers.dev",
       "en": {
         "name": "Dwarika's Hotel",
         "city": "Battisputali, Kathmandu",
@@ -140,8 +140,8 @@
         "fullDesc": "काठमाडौँ उपत्यकाको परम्परागत वास्तुकला र उत्कृष्ट नेपाली आतिथ्यका लागि विश्वप्रसिद्ध।"
       },
       "actions": [
-        { "type": "map", "labelEn": "📍 Google Maps", "labelNe": "📍 नक्सा हेर्नुहोस्", "url": "https://maps.google.com/?q=Dwarikas+Hotel+Kathmandu" },
-        { "type": "whatsapp", "labelEn": "💬 WhatsApp", "labelNe": "💬 व्हाट्सएप", "url": "https://wa.me/97714479488" },
+        { "type": "map", "labelEn": "📍 Google Maps", "labelNe": "📍 नक्सा हेर्नुहोस्", "url": "https://google.com" },
+        { "type": "whatsapp", "labelEn": "💬 WhatsApp", "labelNe": "💬 व्हाट्सएप", "url": "https://wa.me" },
         { "type": "phone", "labelEn": "📞 Call Hotel", "labelNe": "📞 फोन गर्नुहोस्", "url": "tel:+97714479488" }
       ]
     },
@@ -149,7 +149,7 @@
       "id": 6,
       "category": "shopping",
       "featured": false,
-      "image": "images/asan.jpg",
+      "image": "https://workers.dev",
       "en": {
         "name": "Asan Bazaar",
         "city": "Kathmandu",
@@ -167,7 +167,7 @@
         "fullDesc": "काठमाडौँको सबैभन्दा पुरानो व्यापारिक चोक, जहाँ हिमाली चिया, मसला र हस्तकलाका सामानहरू किन्न पाइन्छ।"
       },
       "actions": [
-        { "type": "map", "labelEn": "📍 Google Maps", "labelNe": "📍 नक्सा हेर्नुहोस्", "url": "https://maps.google.com/?q=Asan+Bazaar+Kathmandu" }
+        { "type": "map", "labelEn": "📍 Google Maps", "labelNe": "📍 नक्सा हेर्नुहोस्", "url": "https://google.com" }
       ]
     }
   ]
