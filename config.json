@@ -1,0 +1,174 @@
+{
+  "settings": {
+    "themeColor": "#16263e",
+    "layoutMode": "single-card",
+    "enableDiceGame": true,
+    "bannerText": {
+      "en": "🙏 Namaste Nepal! Tap 🎲 to randomly pick your next stop.",
+      "ne": "🙏 नमस्ते नेपाल! अर्को गन्तव्य छान्न 🎲 थिच्नुहोस्।"
+    }
+  },
+  "categories": [
+    { "key": "attractions", "en": "Top Attractions", "ne": "प्रमुख आकर्षण" },
+    { "key": "food", "en": "Food & Cafes", "ne": "खाना र क्याफे" },
+    { "key": "hotels", "en": "Stays & Hotels", "ne": "बसाइ र होटल" },
+    { "key": "shopping", "en": "Shopping & Markets", "ne": "किनमेल र बजार" }
+  ],
+  "places": [
+    {
+      "id": 1,
+      "category": "attractions",
+      "featured": true,
+      "image": "images/boudhanath.jpg",
+      "en": {
+        "name": "Boudhanath Stupa",
+        "city": "Kathmandu",
+        "hours": "Open 24 Hours",
+        "price": "NPR 400 (Foreigners) / Free (Locals)",
+        "shortDesc": "Iconic UNESCO World Heritage stupa and center of Tibetan Buddhism.",
+        "fullDesc": "One of the largest spherical stupas in Nepal. Walk clockwise with pilgrims spinning prayer wheels, especially at sunset when butter lamps are lit around the base."
+      },
+      "ne": {
+        "name": "बौद्धनाथ स्तूप",
+        "city": "काठमाडौँ",
+        "hours": "२४ घण्टा खुला",
+        "price": "रु. ४०० (विदेशी) / निःशुल्क (नेपाली)",
+        "shortDesc": "युनेस्को विश्व सम्पदा सूचीमा सूचीकृत ऐतिहासिक बौद्ध स्तूप।",
+        "fullDesc": "नेपालको सबैभन्दा ठूलो गोलाकार स्तूपहरू मध्ये एक। साँझको समयमा बत्ती बाल्दा यहाँको वातावरण अत्यन्तै शान्त देखिन्छ।"
+      },
+      "actions": [
+        { "type": "map", "labelEn": "📍 Google Maps", "labelNe": "📍 नक्सा हेर्नुहोस्", "url": "https://maps.google.com/?q=Boudhanath+Stupa+Kathmandu" },
+        { "type": "web", "labelEn": "🌐 Heritage Info", "labelNe": "🌐 थप जानकारी", "url": "https://whc.unesco.org/en/list/121/" }
+      ]
+    },
+    {
+      "id": 2,
+      "category": "attractions",
+      "featured": true,
+      "image": "images/phewa.jpg",
+      "en": {
+        "name": "Phewa Lake & Tal Barahi",
+        "city": "Pokhara",
+        "hours": "6:00 AM – 7:00 PM",
+        "price": "Boat from NPR 700/hr",
+        "shortDesc": "Scenic freshwater lake reflecting the Annapurna mountain range.",
+        "fullDesc": "Rent a colorful wooden doonga boat to visit Tal Barahi Temple on an island in the middle of the lake, with views of Machhapuchhre."
+      },
+      "ne": {
+        "name": "फेवा ताल र तालबाराही",
+        "city": "पोखरा",
+        "hours": "बिहान ६:०० – साँझ ७:००",
+        "price": "डुङ्गा भाडा रु. ७००/घण्टा",
+        "shortDesc": "अन्नपूर्ण हिमशृङ्खलाको छायाँ देखिने मनमोहक ताल।",
+        "fullDesc": "तालको बीचमा रहेको तालबाराही मन्दिर दर्शन गर्न रंगीन काठको डुङ्गा सयर गर्नुहोस्।"
+      },
+      "actions": [
+        { "type": "map", "labelEn": "📍 Google Maps", "labelNe": "📍 नक्सा हेर्नुहोस्", "url": "https://maps.google.com/?q=Phewa+Lake+Pokhara" }
+      ]
+    },
+    {
+      "id": 3,
+      "category": "food",
+      "featured": true,
+      "image": "images/momo.jpg",
+      "en": {
+        "name": "Yangling Tibetan Restaurant (Momos)",
+        "city": "Kathmandu",
+        "hours": "10:00 AM – 9:30 PM",
+        "price": "$ • Authentic Nepali Momos",
+        "shortDesc": "Beloved local eatery famous for steamed momos and spicy chili sauce.",
+        "fullDesc": "A must-visit stop for hand-folded steamed momos, hearty thukpa noodle soup, and traditional Himalayan hospitality."
+      },
+      "ne": {
+        "name": "याङ्लिङ तिब्बती रेस्टुरेन्ट (मःम)",
+        "city": "काठमाडौँ",
+        "hours": "बिहान १०:०० – राति ९:३०",
+        "price": "$ • स्वादिष्ट नेपाली मःम",
+        "shortDesc": "तातो मःम र पिरो अचारका लागि प्रसिद्ध स्थानीय रेस्टुरेन्ट।",
+        "fullDesc": "स्थानीय र पर्यटक दुवैमाझ लोकप्रिय यस ठाउँमा परम्परागत थुक्पा र मःमको उत्कृष्ट स्वाद पाइन्छ।"
+      },
+      "actions": [
+        { "type": "map", "labelEn": "📍 Google Maps", "labelNe": "📍 नक्सा हेर्नुहोस्", "url": "https://maps.google.com/?q=Yangling+Tibetan+Restaurant+Kathmandu" }
+      ]
+    },
+    {
+      "id": 4,
+      "category": "food",
+      "featured": true,
+      "image": "images/coffee.jpg",
+      "en": {
+        "name": "Himalayan Java Coffee",
+        "city": "Thamel, Kathmandu",
+        "hours": "7:00 AM – 9:30 PM",
+        "price": "$$ • Specialty Nepali Coffee",
+        "shortDesc": "Specialty coffee house serving locally grown Nepali Arabica beans.",
+        "fullDesc": "A reliable stop for espresso, freshly baked croissants, and Wi-Fi before or after exploring Thamel."
+      },
+      "ne": {
+        "name": "हिमालयन जाभा कफी",
+        "city": "ठमेल, काठमाडौँ",
+        "hours": "बिहान ७:०० – राति ९:३०",
+        "price": "$$ • नेपाली अर्गानिक कफी",
+        "shortDesc": "नेपालमै उत्पादित अरेबिका कफीको स्वाद पाइने लोकप्रिय क्याफे।",
+        "fullDesc": "ठमेल घुम्नु अघि वा पछि ताजा कफी र बेकरी परिकारको आनन्द लिन उपयुक्त ठाउँ।"
+      },
+      "actions": [
+        { "type": "map", "labelEn": "📍 Google Maps", "labelNe": "📍 नक्सा हेर्नुहोस्", "url": "https://maps.google.com/?q=Himalayan+Java+Coffee+Thamel" },
+        { "type": "phone", "labelEn": "📞 Call Cafe", "labelNe": "📞 फोन गर्नुहोस्", "url": "tel:+97714422519" },
+        { "type": "web", "labelEn": "🌐 Website", "labelNe": "🌐 वेबसाइट", "url": "https://himalayanjava.com" }
+      ]
+    },
+    {
+      "id": 5,
+      "category": "hotels",
+      "featured": false,
+      "image": "images/dwarikas.jpg",
+      "en": {
+        "name": "Dwarika's Hotel",
+        "city": "Battisputali, Kathmandu",
+        "hours": "Check-in 2:00 PM",
+        "price": "$$$$ • Heritage Luxury",
+        "shortDesc": "Living museum hotel featuring intricate Newari woodcarvings.",
+        "fullDesc": "Renowned for preserving centuries-old Kathmandu Valley architecture, courtyard gardens, and fine Nepali dining."
+      },
+      "ne": {
+        "name": "द्वारिकाज होटल",
+        "city": "बत्तीसपुतली, काठमाडौँ",
+        "hours": "चेक-इन दिउँसो २:००",
+        "price": "$$$$ • परम्परागत होटल",
+        "shortDesc": "प्राचीन नेवारी काष्ठकलाको अनुपम नमुना बोकेको जीवन्त संग्रहालय होटल।",
+        "fullDesc": "काठमाडौँ उपत्यकाको परम्परागत वास्तुकला र उत्कृष्ट नेपाली आतिथ्यका लागि विश्वप्रसिद्ध।"
+      },
+      "actions": [
+        { "type": "map", "labelEn": "📍 Google Maps", "labelNe": "📍 नक्सा हेर्नुहोस्", "url": "https://maps.google.com/?q=Dwarikas+Hotel+Kathmandu" },
+        { "type": "whatsapp", "labelEn": "💬 WhatsApp", "labelNe": "💬 व्हाट्सएप", "url": "https://wa.me/97714479488" },
+        { "type": "phone", "labelEn": "📞 Call Hotel", "labelNe": "📞 फोन गर्नुहोस्", "url": "tel:+97714479488" }
+      ]
+    },
+    {
+      "id": 6,
+      "category": "shopping",
+      "featured": false,
+      "image": "images/asan.jpg",
+      "en": {
+        "name": "Asan Bazaar",
+        "city": "Kathmandu",
+        "hours": "6:00 AM – 8:00 PM",
+        "price": "$ • Historic Street Market",
+        "shortDesc": "Bustling traditional market for spices, pashmina, and local snacks.",
+        "fullDesc": "Kathmandu's oldest ceremonial and commercial square—ideal for Himalayan teas, spices, and singing bowls."
+      },
+      "ne": {
+        "name": "असन बजार",
+        "city": "काठमाडौँ",
+        "hours": "बिहान ६:०० – राति ८:००",
+        "price": "$ • परम्परागत बजार",
+        "shortDesc": "मसला, पस्मिना, तामाका भाँडा र स्थानीय परिकार पाइने व्यस्त बजार।",
+        "fullDesc": "काठमाडौँको सबैभन्दा पुरानो व्यापारिक चोक, जहाँ हिमाली चिया, मसला र हस्तकलाका सामानहरू किन्न पाइन्छ।"
+      },
+      "actions": [
+        { "type": "map", "labelEn": "📍 Google Maps", "labelNe": "📍 नक्सा हेर्नुहोस्", "url": "https://maps.google.com/?q=Asan+Bazaar+Kathmandu" }
+      ]
+    }
+  ]
+}
